@@ -202,13 +202,13 @@ export default function Home() {
           </div>
           <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory scrollbar-none -mx-4 px-4 pb-2 md:mx-auto md:grid md:grid-cols-2 md:gap-8 md:overflow-visible md:px-0 md:pb-0 max-w-5xl">
             {[
-              { name: "card1_name", cuisine: "card1_cuisine", city: "card1_city", img: "/screenshots/domo-home.jpg", url: "https://domo-rt.de" },
-              { name: "card4_name", cuisine: "card4_cuisine", city: "card4_city", img: "/screenshots/zitadelle-home.jpg", url: "https://zitadelle-stuttgart.de" },
-              { name: "card2_name", cuisine: "card2_cuisine", city: "card2_city", img: "/screenshots/side-kebap-home.jpg", url: "https://kebap-cannstatt.de" },
-              { name: "card3_name", cuisine: "card3_cuisine", city: "card3_city", img: "/screenshots/roma-home.jpg", url: "https://roma-damaskus.de" },
-              { name: "card5_name", cuisine: "card5_cuisine", city: "card5_city", img: "/screenshots/toledo-home.jpg", url: "https://toledo-lounge.de" },
               { name: "card6_name", cuisine: "card6_cuisine", city: "card6_city", img: "/screenshots/remstack-home.jpg", url: "https://remstack.de" },
+              { name: "card3_name", cuisine: "card3_cuisine", city: "card3_city", img: "/screenshots/roma-home.jpg", url: "https://roma-damaskus.de" },
               { name: "card7_name", cuisine: "card7_cuisine", city: "card7_city", img: "/screenshots/beirut-bites-home.jpg", url: "https://beirutbites.de" },
+              { name: "card1_name", cuisine: "card1_cuisine", city: "card1_city", img: "/screenshots/domo-home.jpg", url: "https://domo-rt.de" },
+              { name: "card2_name", cuisine: "card2_cuisine", city: "card2_city", img: "/screenshots/side-kebap-home.jpg", url: "https://kebap-cannstatt.de" },
+              { name: "card4_name", cuisine: "card4_cuisine", city: "card4_city", img: "/screenshots/zitadelle-home.jpg", url: "https://zitadelle-stuttgart.de" },
+              { name: "card5_name", cuisine: "card5_cuisine", city: "card5_city", img: "/screenshots/toledo-home.jpg", url: "https://toledo-lounge.de" },
             ].map((r, idx) => (
               <motion.a
                 key={r.name}
