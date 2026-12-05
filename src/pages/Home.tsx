@@ -208,6 +208,7 @@ export default function Home() {
               { name: "card3_name", cuisine: "card3_cuisine", city: "card3_city", img: "/screenshots/roma-home.jpg", url: "https://roma-damaskus.de" },
               { name: "card5_name", cuisine: "card5_cuisine", city: "card5_city", img: "/screenshots/toledo-home.jpg", url: "https://toledo-lounge.de" },
               { name: "card6_name", cuisine: "card6_cuisine", city: "card6_city", img: "/screenshots/remstack-home.jpg", url: "https://remstack.de" },
+              { name: "card7_name", cuisine: "card7_cuisine", city: "card7_city", img: "/screenshots/beirut-bites-home.jpg", url: "https://beirutbites.de" },
             ].map((r, idx) => (
               <motion.a
                 key={r.name}
@@ -255,7 +256,7 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="snap-center shrink-0 w-[85%] md:w-auto md:col-span-2"
+              className="snap-center shrink-0 w-[85%] md:w-auto"
             >
               <Link
                 href="/kontakt"
