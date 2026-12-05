@@ -60,7 +60,8 @@ export default function Pricing() {
               <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">{tk("recommended")}</div>
               <div className="text-xl font-extrabold text-slate-900 mb-1">{tk("flat_label")}</div>
               <div className="text-3xl font-extrabold text-primary mt-2 mb-1"><bdi>{tk("flat_price")}</bdi></div>
-              <div className="text-slate-500 text-sm mb-5">{tk("flat_suffix")}</div>
+              <div className="text-slate-500 text-sm mb-2">{tk("flat_suffix")}</div>
+              <div className="text-xs font-semibold text-primary mb-5">{tk("flat_deposit")}</div>
               <ul className="space-y-2.5 text-sm text-slate-700 flex-1">
                 {["flat_b1", "flat_b2", "flat_b3", "flat_b4", "flat_b5"].map((k) => (
                   <li key={k} className="flex items-start gap-2">

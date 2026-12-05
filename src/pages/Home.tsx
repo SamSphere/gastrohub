@@ -207,6 +207,7 @@ export default function Home() {
               { name: "card2_name", cuisine: "card2_cuisine", city: "card2_city", img: "/screenshots/side-kebap-home.jpg", url: "https://kebap-cannstatt.de" },
               { name: "card3_name", cuisine: "card3_cuisine", city: "card3_city", img: "/screenshots/roma-home.jpg", url: "https://roma-damaskus.de" },
               { name: "card5_name", cuisine: "card5_cuisine", city: "card5_city", img: "/screenshots/toledo-home.jpg", url: "https://toledo-lounge.de" },
+              { name: "card6_name", cuisine: "card6_cuisine", city: "card6_city", img: "/screenshots/remstack-home.jpg", url: "https://remstack.de" },
             ].map((r, idx) => (
               <motion.a
                 key={r.name}
@@ -254,7 +255,7 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="snap-center shrink-0 w-[85%] md:w-auto"
+              className="snap-center shrink-0 w-[85%] md:w-auto md:col-span-2"
             >
               <Link
                 href="/kontakt"
@@ -335,7 +336,8 @@ export default function Home() {
                 <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">{t("pricing.recommended")}</div>
                 <div className="text-xl font-extrabold text-slate-900 mb-1">{t("pricing.flat_label")}</div>
                 <div className="text-3xl font-extrabold text-primary mt-2 mb-1"><bdi>{t("pricing.flat_price")}</bdi></div>
-                <div className="text-slate-500 text-sm mb-5">{t("pricing.flat_suffix")}</div>
+                <div className="text-slate-500 text-sm mb-2">{t("pricing.flat_suffix")}</div>
+                <div className="text-xs font-semibold text-primary mb-5">{t("pricing.flat_deposit")}</div>
                 <ul className="space-y-2.5 text-sm text-slate-700 flex-1">
                   {["flat_b1", "flat_b2", "flat_b3", "flat_b4", "flat_b5"].map((k) => (
                     <li key={k} className="flex items-start gap-2">

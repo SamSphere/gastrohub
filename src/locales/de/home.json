@@ -15,7 +15,7 @@
   },
   "live_restaurants": {
     "title": "Unsere Designs",
-    "subtitle": "Vier Restaurants, die heute über GastroHub verkaufen, jedes mit eigener Domain, eigenem Design und eigener Speisekarte. Klicken Sie eine Karte an und Sie stehen im echten Shop.",
+    "subtitle": "Sechs Restaurants, die heute über GastroHub verkaufen, jedes mit eigener Domain, eigenem Design und eigener Speisekarte. Klicken Sie eine Karte an und Sie stehen im echten Shop.",
     "card1_name": "dOmO Restaurant",
     "card1_cuisine": "Syrische Küche",
     "card1_city": "Reutlingen",
@@ -32,6 +32,9 @@
     "card5_name": "Toledo Lounge",
     "card5_cuisine": "Cocktail- & Shisha-Bar",
     "card5_city": "Waiblingen",
+    "card6_name": "Rems Tack",
+    "card6_cuisine": "Holzkohlegrill & Oriental Street Food",
+    "card6_city": "Waiblingen",
     "live_badge": "Live",
     "cta_card_title": "Ihr Restaurant als Nächstes?",
     "cta_card_body": "Unverbindliches Erstgespräch, in wenigen Wochen online."
@@ -52,7 +55,7 @@
   },
   "pricing": {
     "meta_title": "Preise",
-    "meta_description": "Drei Preismodelle für die GastroHub Restaurantplattform: Menü & Reservierungen (300 € einmalig plus 25 € im Monat), Einstieg (50 € im Monat) oder Flatrate (100 € im Monat, Tablet und Drucker inklusive).",
+    "meta_description": "Drei Preismodelle für die GastroHub Restaurantplattform: Menü & Reservierungen (300 € einmalig plus 25 € im Monat), Einstieg (50 € im Monat) oder Flatrate (120 € im Monat, 300 € Anzahlung, Tablet und Drucker inklusive).",
     "title": "Einfache Preismodelle",
     "subtitle": "Drei Modelle, die mit Ihrem Restaurant mitwachsen. Starten Sie klein, wechseln Sie jederzeit.",
     "einmal_label": "Menü & Reservierungen",
@@ -64,8 +67,9 @@
     "einmal_b4": "Eigene E-Mail-Adresse auf Ihrer Domain (z. B. info@ihrrestaurant.de)",
     "einmal_b5": "Hosting inklusive",
     "flat_label": "Flatrate",
-    "flat_price": "100 €",
+    "flat_price": "120 €",
     "flat_suffix": "pro Monat",
+    "flat_deposit": "300 € Anzahlung bei Bestellung, wird mit den ersten Monatsgebühren verrechnet",
     "flat_b1": "Online-Bestellungen und Tischreservierungen",
     "flat_b2": "Tablet und Drucker inklusive",
     "flat_b3": "Eigene Website, Speisekarte, QR-Code und E-Mail-Adresse inklusive",
